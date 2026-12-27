@@ -6,7 +6,7 @@
 
 # Game Dev Step 1.2:
 
-  * Godot Engine 2D (Not Yet)
+  * Godot Engine 2D (2027)
 
   * Godot UI (2027)
 
