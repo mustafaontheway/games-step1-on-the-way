@@ -6,7 +6,9 @@
 
 # Game Dev Step 1.X: 
 
-  I've put Roblox game development on hold for now due to the access ban in Türkiye.
+  I've put Roblox game development on hold for now due to the access ban in Türkiye. 
+  
+  I've made this decision because I can't be 100% certain that developing games on Roblox won't lead to legal issues in Türkiye.
 
   * My Roblox Games (202X)
 
