@@ -1,14 +1,14 @@
 # Game Dev Step 1.1:
 
-  * My Roblox Games (2027)
-
-  * Lua & Luau (2027)
-
-# Game Dev Step 1.2:
-
   * Godot Engine 2D (2027)
 
   * Godot UI (2027)
+
+# Game Dev Step 1.X: I've put Roblox game development on hold for now due to the access ban in Türkiye.
+
+  * My Roblox Games (202X)
+
+  * Lua & Luau (202X)
 
 # Game Dev Step 1.3:
 
