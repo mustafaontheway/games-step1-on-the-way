@@ -4,7 +4,9 @@
 
   * Godot UI (2027)
 
-# Game Dev Step 1.X: I've put Roblox game development on hold for now due to the access ban in Türkiye.
+# Game Dev Step 1.X: 
+
+  I've put Roblox game development on hold for now due to the access ban in Türkiye.
 
   * My Roblox Games (202X)
 
