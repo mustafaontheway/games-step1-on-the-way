@@ -1,0 +1,16 @@
+extends Node2D
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	
+	print_tree_pretty()
+	
+	print("Number of Hero's children nodes: %d" % $Hero.get_child_count())
+	
+	print("Number of LittleHero's children nodes: %d" % $Hero/LittleHero.get_child_count())
+	
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+
+# main.gd
